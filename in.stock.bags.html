@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="mystyle.css">
+  <title>JS - In stock bags</title>
+  </head>
+<body>
+ 
+<header class="header">
+    <div class="logo">
+      <img src="imgs/logo.jpeg" alt="logo">
+    </div>
+
+    <nav class= "nav" >
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+         <li><a href="about.us.html">About us</a></li>
+          <li><a href="in.stock.bags.html">In stock bags</a></li>
+         <li><a href="Customize.your.bag.html">Customize your bag</a></li>  
+         <li><a href="Gallery.html">Gallery</a></li>  
+      </ul>
+    </nav>
+
+    <div class="cta"> 
+
+<div class="cart-overlay" id="cartOverlay" hidden></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="cart-header">
+    <h3>Your cart</h3>
+    <button class="cart-close" id="closeCart" aria-label="Close cart">✕</button>
+  </div>
+
+  <div class="cart-body" id="cartItems">
+    <p class="cart-empty" id="cartEmpty">Your cart is empty.</p>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">€ 0,00</strong>
+    </div>
+
+    <a class="checkout-button" href="cart.html">Proceed to checkout</a>
+  </div>
+</aside>
+
+  <a href="#" class="cart-button" id="openCart" aria-label="Open cart">
+  <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="9" cy="20" r="1.5"/>
+    <circle cx="18" cy="20" r="1.5"/>
+  </svg>
+  <span class="cart-text">Cart</span>
+
+  <span class="cart-badge" id="cartBadge" aria-label="Items in cart">0</span>
+</a>
+
+
+   <a href="in.stock.bags.it.html" class="lang-button" aria-label="Switch to Italian" title="Italiano">
+      <svg class="lang-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M2 12h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 2c3 3 3 17 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 2c-3 3-3 17 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="lang-text">IT</span>
+    </a>
+  </div>
+</header>
+
+
+  <main class="shop">
+  <h1 class="shop-title">In stock bags</h1>
+  <p class="shop-subtitle">Ready to ship in 24/48h.</p>
+
+  <section class="product-grid">
+  
+    <article class="product-card">
+      <a href="#" class="product-link">
+      <img src="imgs/bag1.jpg" alt="Crochet bag - model 1" class="product-img">
+        <h3 class="product-name">Clutch Green</h3>
+        <p class="product-price">€29,99</p>
+      </a>
+
+    <button
+  class="add-to-cart"
+  type="button"
+  data-name="Clutch Green"
+  data-price="29.99"
+  data-img="imgs/bag1.jpg"
+  aria-label="Add Clutch Green to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag2.jpg" alt="Crochet bag - model 2" class="product-img">
+        <h3 class="product-name">Clutch Black</h3>
+        <p class="product-price">€29,99</p>
+      </a>
+
+     <button
+  class="add-to-cart"
+  type="button"
+  data-name="Clutch Black"
+  data-price="29.99"
+  data-img="imgs/bag2.jpg"
+  aria-label="Add Clutch black to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag3.jpg" alt="Crochet bag - model 3" class="product-img">
+        <h3 class="product-name">Clutch Rose</h3>
+        <p class="product-price">€29,99</p>
+      </a>
+
+    <button
+  class="add-to-cart"
+  type="button"
+  data-name="Clutch Rose"
+  data-price="29.99"
+  data-img="imgs/bag3.jpg"
+  aria-label="Add Clutch Rose to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag4.jpg" alt="Crochet bag - model 4" class="product-img">
+        <h3 class="product-name">Clutch Red</h3>
+        <p class="product-price">€29,99</p>
+      </a>
+
+      <button
+  class="add-to-cart"
+  type="button"
+  data-name="Clutch Red"
+  data-price="29.99"
+  data-img="imgs/bag4.jpg"
+  aria-label="Add Clutch Red to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag5.jpg" alt="Crochet bag - model 5" class="product-img">
+        <h3 class="product-name">Clutch Blue</h3>
+        <p class="product-price">€29,99</p>
+      </a>
+
+      <button
+  class="add-to-cart"
+  type="button"
+  data-name="Clutch Blue"
+  data-price="29.99"
+  data-img="imgs/bag5.jpg"
+  aria-label="Add Clutch Blue to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag6.jpg" alt="Crochet bag - model 6" class="product-img">
+        <h3 class="product-name">Clutch Yellow</h3>
+        <p class="product-price">€29,99</p>
+      </a>
+
+        <button
+  class="add-to-cart"
+  type="button"
+  data-name="Clutch Yellow"
+  data-price="29.99"
+  data-img="imgs/bag6.jpg"
+  aria-label="Add Clutch Yellow to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag7.jpg" alt="Crochet bag - model 7" class="product-img">
+        <h3 class="product-name">Clutch Brown</h3>
+        <p class="product-price">€29,99</p>
+      </a>
+
+      <button
+  class="add-to-cart"
+  type="button"
+  data-name="Clutch Brown"
+  data-price="29.99"
+  data-img="imgs/bag7.jpg"
+  aria-label="Add Clutch Brown to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag8.jpg" alt="Crochet bag - model 8" class="product-img">
+        <h3 class="product-name">Clutch Dark Green</h3>
+        <p class="product-price">€29,99</p>
+      </a>
+
+      <button
+  class="add-to-cart"
+  type="button"
+  data-name="Clutch Dark Green"
+  data-price="29.99"
+  data-img="imgs/bag8.jpg"
+  aria-label="Add Clutch Dark Green to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag9.jpg" alt="Crochet bag - model 9" class="product-img">
+        <h3 class="product-name">Clutch Bordeaux</h3>
+        <p class="product-price">€29,99</p>
+      </a>
+
+      <button
+  class="add-to-cart"
+  type="button"
+  data-name="Clutch Bordeaux"
+  data-price="29.99"
+  data-img="imgs/bag9.jpg"
+  aria-label="Add Clutch Bordeaux to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag10.jpg" alt="Crochet bag - model 10" class="product-img">
+        <h3 class="product-name">Clutch Gray</h3>
+        <p class="product-price">€29,99</p>
+      </a>
+
+      <button
+  class="add-to-cart"
+  type="button"
+  data-name="Clutch Gray"
+  data-price="29.99"
+  data-img="imgs/bag10.jpg"
+  aria-label="Add Clutch Gray to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag11.jpg" alt="Crochet bag - model 11" class="product-img">
+        <h3 class="product-name">White Sparkle</h3>
+        <p class="product-price">€34,99</p>
+      </a>
+
+      <button
+  class="add-to-cart"
+  type="button"
+  data-name="White Sparkle"
+  data-price="34.99"
+  data-img="imgs/bag11.jpg"
+  aria-label="Add White Sparkle to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag12.jpg" alt="Crochet bag - model 11" class="product-img">
+        <h3 class="product-name">Green Sparkle</h3>
+        <p class="product-price">€34,99</p>
+      </a>
+
+     <button
+  class="add-to-cart"
+  type="button"
+  data-name="Green Sparkle"
+  data-price="34.99"
+  data-img="imgs/bag12.jpg"
+  aria-label="Add Green Sparkle to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag13.jpg" alt="Crochet bag - model 11" class="product-img">
+        <h3 class="product-name">Gray Sparkle</h3>
+        <p class="product-price">€34,99</p>
+      </a>
+
+      <button
+  class="add-to-cart"
+  type="button"
+  data-name="Gray Sparkle"
+  data-price="34.99"
+  data-img="imgs/bag13.jpg"
+  aria-label="Add Gray Sparkle to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+    <article class="product-card">
+      <a href="#" class="product-link">
+        <img src="imgs/bag14.jpg" alt="Crochet bag - model 11" class="product-img">
+        <h3 class="product-name">Brown Sparkle</h3>
+        <p class="product-price">€34,99</p>
+      </a>
+
+    <button
+  class="add-to-cart"
+  type="button"
+  data-name="Brown Sparkle"
+  data-price="34.99"
+  data-img="imgs/bag14.jpg"
+  aria-label="Add Brown Sparkle to cart"
+ >
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M12 9v6M9 12h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  Add
+</button>
+    </article>
+
+  <article class="product-card sold-out">
+  <a href="#" class="product-link">
+    <span class="badge-soldout">SOLD OUT</span>
+    <img src="imgs/bag15.jpg" alt="Crochet bag - model 11" class="product-img">
+    <h3 class="product-name">Red Sparkle</h3>
+    <p class="product-price">€34,99</p>
+  </a>
+
+<button
+    class="add-to-cart"
+    type="button"
+    data-name="Red Sparkle"
+    data-price="34.99"
+    data-img="imgs/bag15.jpg"
+    aria-label="Red Sparkle sold out"
+    disabled
+  >
+    Sold out
+</button>
+    </article>
+
+  </section>
+</main>
+
+ <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h4 class="footer-title">JS</h4>
+      <p class="footer-text">Clutch bags. Made in Italy.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-title">Link</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="in.stock.bags.html">Shop</a></li>
+        <li><a href="about.us.html">About us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-title">Legal</h4>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="privacy.html">Cookie Policy</a></li>
+        <li><a href="#" id="open-cookie-settings">Cookie preference</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="footer-year"></span> JS. Tutti i diritti riservati.</p>
+  </div>
+</footer>
+
+<script src="javascript.js"></script>
+</body>
+</html>

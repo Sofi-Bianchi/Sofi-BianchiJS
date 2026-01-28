@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="mystyle.css">
+  <title>JS - About us</title>
+  </head>
+<body>
+
+<header class="header">
+    <div class="logo">
+      <img src="imgs/logo.jpeg" alt="logo">
+    </div>
+
+    <nav class= "nav" >
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+         <li><a href="about.us.html">Chi siamo</a></li>
+          <li><a href="in.stock.bags.html">Borse disponibili</a></li>
+         <li><a href="Customize.your.bag.html">Personalizza la tua borsa</a></li>  
+         <li><a href="Gallery.html">Galleria</a></li>  
+      </ul>
+    </nav>
+
+    <div class="cta"> 
+
+<div class="cart-overlay" id="cartOverlay" hidden></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="cart-header">
+    <h3>Il tuo carrello</h3>
+    <button class="cart-close" id="closeCart" aria-label="Close cart">✕</button>
+  </div>
+
+  <div class="cart-body" id="cartItems">
+    <p class="cart-empty" id="cartEmpty">Il tuo carrello è vuoto.</p>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Totale</span>
+      <strong id="cartTotal">€ 0,00</strong>
+    </div>
+
+    <a class="checkout-button" href="cart.html">Procedi al checkout</a>
+  </div>
+</aside>
+
+  <a href="#" class="cart-button" id="openCart" aria-label="Open cart">
+  <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="9" cy="20" r="1.5"/>
+    <circle cx="18" cy="20" r="1.5"/>
+  </svg>
+  <span class="cart-text">Carrello</span>
+
+  <span class="cart-badge" id="cartBadge" aria-label="Items in cart">0</span>
+</a>
+
+
+   <a href="Gallery.html" class="lang-button" aria-label="Switch to Italian" title="Italiano">
+      <svg class="lang-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M2 12h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 2c3 3 3 17 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 2c-3 3-3 17 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="lang-text">EN</span>
+    </a>
+  </div>
+</header>
+
+<section class="gallery" id="gallery">
+  <div class="gallery-header">
+    <h2>Galleria Look</h2>
+    <p>Prendi ispirazione dai look delle nostre clienti✨</p>
+  </div>
+
+  <div class="gallery-slider" aria-roledescription="carousel" aria-label="Gallery clienti">
+    <button class="gallery-button prev" type="button" aria-label="Immagine precedente">
+      ‹
+    </button>
+
+    <div class="gallery-viewport">
+      <figure class="gallery-slide is-active">
+        <img src="imgs/gallery1.jpg" alt="Look cliente 1 con clutch" loading="lazy">
+      </figure>
+      <figure class="gallery-slide">
+        <img src="imgs/gallery2.jpg" alt="Look cliente 2 con clutch" loading="lazy">
+      </figure>
+      <figure class="gallery-slide">
+        <img src="imgs/gallery3.jpg" alt="Look cliente 3 con clutch" loading="lazy">
+      </figure>
+      <figure class="gallery-slide">
+        <img src="imgs/gallery4.jpg" alt="Look cliente 4 con clutch" loading="lazy">
+      </figure>
+      <figure class="gallery-slide">
+        <img src="imgs/gallery5.jpg" alt="Look cliente 4 con clutch" loading="lazy">
+      </figure>
+      <figure class="gallery-slide">
+        <img src="imgs/gallery6.jpg" alt="Look cliente 4 con clutch" loading="lazy">
+      </figure>
+    </div>
+
+    <button class="gallery-button next" type="button" aria-label="Immagine successiva">
+      ›
+    </button>
+  </div>
+</section>
+
+
+ <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h4 class="footer-title">JS</h4>
+      <p class="footer-text">Clutch bags. Made in Italy.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-title">Link</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="in.stock.bags.html">Shop</a></li>
+        <li><a href="about.us.html">Chi siamo</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-title">Legali</h4>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Politica sulla Privacy</a></li>
+        <li><a href="privacy.html">Politica sui Cookie</a></li>
+        <li><a href="#" id="open-cookie-settings">Preferenze sui Cookie</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="footer-year"></span> JS. Tutti i diritti riservati.</p>
+  </div>
+</footer>
+
+<script src="javascript.js"></script>
+</body>
+</html>

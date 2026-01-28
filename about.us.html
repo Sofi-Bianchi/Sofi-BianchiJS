@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="mystyle.css">
+  <title>JS - About us</title>
+  </head>
+<body>
+
+<header class="header">
+    <div class="logo">
+      <img src="imgs/logo.jpeg" alt="logo">
+    </div>
+
+    <nav class= "nav" >
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+         <li><a href="about.us.html">About us</a></li>
+          <li><a href="in.stock.bags.html">In stock bags</a></li>
+         <li><a href="Customize.your.bag.html">Customize your bag</a></li>  
+         <li><a href="Gallery.html">Gallery</a></li>  
+      </ul>
+    </nav>
+
+    <div class="cta"> 
+
+<div class="cart-overlay" id="cartOverlay" hidden></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="cart-header">
+    <h3>Your cart</h3>
+    <button class="cart-close" id="closeCart" aria-label="Close cart">✕</button>
+  </div>
+
+  <div class="cart-body" id="cartItems">
+    <p class="cart-empty" id="cartEmpty">Your cart is empty.</p>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">€ 0,00</strong>
+    </div>
+
+    <a class="checkout-button" href="cart.html">Proceed to checkout</a>
+  </div>
+</aside>
+
+  <a href="#" class="cart-button" id="openCart" aria-label="Open cart">
+  <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="9" cy="20" r="1.5"/>
+    <circle cx="18" cy="20" r="1.5"/>
+  </svg>
+  <span class="cart-text">Cart</span>
+
+  <span class="cart-badge" id="cartBadge" aria-label="Items in cart">0</span>
+</a>
+
+   <a href="about.us.it.html" class="lang-button" aria-label="Switch to Italian" title="Italiano">
+      <svg class="lang-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M2 12h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 2c3 3 3 17 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 2c-3 3-3 17 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="lang-text">IT</span>
+    </a>
+  </div>
+</header>
+
+ <main class="about">
+
+    <section class="about-section">
+      <div class="about-grid">
+        <div class="about-text">
+          <h1 class="about-title">About us</h1>
+          <p class="about-paragraph">
+            Jada e Sofia started as a hobby, and slowly became a daily ritual, shared by two friends united by one genuine passion: fashion. Stitch after stitch, what began as a simple handmade gesture turned into a clear idea of style: thoughtful, personal, and defined by details that stand out without shouting.
+          </p>
+          <p class="about-paragraph">
+            Our name captures the heart of the project: Journey of Stretches. A journey made of weaving, time, and small creative “pulls” that shape unique bags meant to be worn and lived in every day.
+          <p class="about-paragraph">
+            Each bag is handmade in Italy, in limited quantities, with special attention to quality and sustainability. We choose carefully sourced, high-quality yarns, selected for their feel and durability, and we work with a mindful approach that values craftsmanship and helps reduce waste. We don’t chase seasons, we follow people.
+          </p>
+        </div>
+
+        <div class="about-media">
+          <img src="imgs/about1.jpg" alt="Crochet bag detail" />
+        </div>
+      </div>
+    </section>
+
+    <div class="about-divider"></div>
+
+   <div class="about-divider"></div>
+
+<section class="about-section">
+  <div class="about-text-full">
+      <h2 class="about-subtitle">The Concept</h2>
+      <p class="about-paragraph">
+        We believe style is always in motion: it changes with your mood, your outfit, a night out, a trip. That’s why Jada e Sofia was born from a simple, powerful idea: giving everyone the freedom to express their style by changing their bag’s color and vibe, without having to face unsustainable costs.
+      </p>
+      <p class="about-paragraph">
+        We want “the bag of the day” to feel effortless: more freedom, more combinations, more creativity, without compromising on quality, design, or responsibility. Because fashion, when it’s made well, should make you feel good. Always.
+      </p>
+    </div>
+</section>
+
+  </main>
+
+ <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h4 class="footer-title">JS</h4>
+      <p class="footer-text">Clutch bags. Made in Italy.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-title">Link</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="in.stock.bags.html">Shop</a></li>
+        <li><a href="about.us.html">About us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-title">Legal</h4>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="privacy.html">Cookie Policy</a></li>
+        <li><a href="#" id="open-cookie-settings">Cookie preference</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="footer-year"></span> JS. Tutti i diritti riservati.</p>
+  </div>
+</footer>
+
+<script src="javascript.js"></script>
+</body>
+</html>

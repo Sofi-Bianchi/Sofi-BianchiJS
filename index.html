@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="mystyle.css">
+  <title>JS - Home</title>
+  </head>
+<body>
+ 
+<header class="header">
+    <div class="logo">
+      <img src="imgs/logo.jpeg" alt="logo">
+    </div>
+
+    <nav class= "nav" >
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+         <li><a href="about.us.html">About us</a></li>
+          <li><a href="in.stock.bags.html">In stock bags</a></li>
+         <li><a href="Customize.your.bag.html">Customize your bag</a></li>  
+         <li><a href="Gallery.html">Gallery</a></li>  
+      </ul>
+    </nav>
+
+    <div class="cta"> 
+
+
+<div class="cart-overlay" id="cartOverlay" hidden></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="cart-header">
+    <h3>Your cart</h3>
+    <button class="cart-close" id="closeCart" aria-label="Close cart">✕</button>
+  </div>
+
+  <div class="cart-body" id="cartItems">
+    <p class="cart-empty" id="cartEmpty">Your cart is empty.</p>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">€ 0,00</strong>
+    </div>
+
+    <a class="checkout-button" href="cart.html">Proceed to checkout</a>
+  </div>
+</aside>
+
+  <a href="#" class="cart-button" id="openCart" aria-label="Open cart">
+  <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="9" cy="20" r="1.5"/>
+    <circle cx="18" cy="20" r="1.5"/>
+  </svg>
+  <span class="cart-text">Cart</span>
+
+  <span class="cart-badge" id="cartBadge" aria-label="Items in cart">0</span>
+</a>
+
+
+   <a href="index.it.html" class="lang-button" aria-label="Switch to Italian" title="Italiano">
+      <svg class="lang-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M2 12h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 2c3 3 3 17 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 2c-3 3-3 17 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="lang-text">IT</span>
+    </a>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="hero-overlay">
+    <h1 class="hero-title">MADE IN ITALY</h1>
+    <p class="hero-subtitle">
+      Handmade crochet bags, crafted stitch by stitch, made to shine with you.
+    </p>
+  </div>
+</section>
+
+
+<section class="info-bar">
+  <div class="info-bar__container">
+
+    <div class="info-item">
+      <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 7h13v10H3z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M16 10h4l1 2v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="7" cy="19" r="1.5" fill="currentColor"/>
+        <circle cx="18" cy="19" r="1.5" fill="currentColor"/>
+      </svg>
+      <h3>EXPRESS SHIPPING</h3>
+      <p>Free shipping for orders over €50</p>
+    </div>
+
+    <div class="info-item">
+      <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2l2.5 6.5L21 9l-5 4.3L17.5 20 12 16.8 6.5 20 8 13.3 3 9l6.5-.5L12 2z"
+              fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      </svg>
+      <h3>SECURE PAYMENTS</h3>
+      <p>Secure payments guaranteed</p>
+    </div>
+
+    <div class="info-item">
+      <svg class="info-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 12a8 8 0 0 1-8 8H7l-4 2 1.5-4A8 8 0 1 1 21 12z"
+              fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      </svg>
+      <h3>CUSTOMER CARE</h3>
+      <p>For any doubts contact us via email at<br><strong>JScustomercare@gmail.com</strong></p>
+    </div>
+
+  </div>
+</section>
+
+
+  <div class="floating-links-container">
+     
+      <a href="#" class="floating-Newsletter-button" id="openNewsletter">
+        <svg class="envelope-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 6h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M22 8 12 14 2 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="Newsletter-text">Newsletter</span>
+      </a>
+    </div>
+
+  <div class="nl-overlay" id="nlOverlay" hidden></div>
+
+<div class="nl-modal" id="nlModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="nlTitle">
+  <button class="nl-close" id="nlClose" type="button" aria-label="Close newsletter popup">✕</button>
+
+  <div class="nl-content">
+    <h3 id="nlTitle">Join the Newsletter</h3>
+    <p class="nl-sub">Get new drops, restocks, and styling inspiration. No spam.</p>
+
+    <form class="nl-form" id="nlForm" novalidate>
+      <div class="nl-grid">
+        <div class="nl-field">
+          <label for="nlFirst">Name</label>
+          <input id="nlFirst" name="firstName" type="text" autocomplete="given-name" required>
+        </div>
+
+        <div class="nl-field">
+          <label for="nlEmail">Email</label>
+          <input id="nlEmail" name="email" type="email" autocomplete="email" required placeholder="name@email.com">
+        </div>
+      </div> 
+
+      <div class="nl-consents">
+        <label class="nl-check">
+          <input id="nlPrivacy" type="checkbox" required>
+          <span>
+            I have read and agree to the <a href="#" target="_blank" rel="noopener">Privacy Policy</a> and consent to the processing of my personal data for newsletter subscription.
+          </span>
+        </label>
+
+        <label class="nl-check">
+          <input id="nlMarketing" type="checkbox">
+          <span>I agree to receive marketing communications (optional).</span>
+        </label>
+
+        <label class="nl-check">
+          <input id="nlThird" type="checkbox">
+          <span>I agree to data sharing with trusted partners for promotional offers (optional).</span>
+        </label>
+      </div>
+
+      <p class="nl-note">You can unsubscribe at any time via the link in our emails.</p>
+
+      <button class="nl-submit" type="submit">Subscribe</button>
+      <p class="nl-msg" id="nlMsg" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+
+ <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h4 class="footer-title">JS</h4>
+      <p class="footer-text">Clutch bags. Made in Italy.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-title">Link</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="in.stock.bags.html">Shop</a></li>
+        <li><a href="about.us.html">About us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-title">Legal</h4>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="privacy.html">Cookie Policy</a></li>
+        <li><a href="#" id="open-cookie-settings">Cookie preference</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="footer-year"></span> JS. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="javascript.js"></script>
+</body>
+</html>

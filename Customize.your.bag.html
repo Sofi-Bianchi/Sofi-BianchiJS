@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="mystyle.css">
+  <title>JS - Customize your bag</title>
+  </head>
+<body>
+ 
+<header class="header">
+    <div class="logo">
+      <img src="imgs/logo.jpeg" alt="logo">
+    </div>
+
+    <nav class= "nav" >
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+         <li><a href="about.us.html">About us</a></li>
+          <li><a href="in.stock.bags.html">In stock bags</a></li>
+         <li><a href="Customize.your.bag.html">Customize your bag</a></li>  
+         <li><a href="Gallery.html">Gallery</a></li>  
+      </ul>
+    </nav>
+
+    <div class="cta"> 
+
+<div class="cart-overlay" id="cartOverlay" hidden></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+  <div class="cart-header">
+    <h3>Your cart</h3>
+    <button class="cart-close" id="closeCart" aria-label="Close cart">✕</button>
+  </div>
+
+  <div class="cart-body" id="cartItems">
+    <p class="cart-empty" id="cartEmpty">Your cart is empty.</p>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">€ 0,00</strong>
+    </div>
+
+    <a class="checkout-button" href="cart.html">Proceed to checkout</a>
+  </div>
+</aside>
+
+  <a href="#" class="cart-button" id="openCart" aria-label="Open cart">
+  <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6h15l-1.5 9h-12L6 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="9" cy="20" r="1.5"/>
+    <circle cx="18" cy="20" r="1.5"/>
+  </svg>
+  <span class="cart-text">Cart</span>
+
+  <span class="cart-badge" id="cartBadge" aria-label="Items in cart">0</span>
+</a>
+
+
+   <a href="customize.your.bag.it.html" class="lang-button" aria-label="Switch to Italian" title="Italiano">
+      <svg class="lang-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M2 12h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 2c3 3 3 17 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 2c-3 3-3 17 0 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="lang-text">IT</span>
+    </a>
+  </div>
+</header>
+
+
+<main class="customize-page">
+  <section class="customize-section">
+    <h1 class="customize-title">Customize your bag</h1>
+    <p class="customize-intro">
+      Choose your options and leave your email. We’ll contact you to complete the purchase and share the waiting time.
+    </p>
+
+    <form class="customize-form" id="customizeForm" action="#" method="post">
+
+      <div class="field">
+        <label for="fullName">Name and surname</label>
+        <input id="fullName" name="fullName" type="text" placeholder="e.g. Jane Doe" required>
+      </div>
+
+      <div class="field">
+        <label for="dimension">Select dimension</label>
+        <select id="dimension" name="dimension" required>
+          <option value="" disabled selected>Select one</option>
+          <option value="small">Small</option>
+          <option value="medium">Medium</option>
+          <option value="big">Big</option>
+        </select>
+      </div>
+
+      <fieldset class="field">
+        <legend>Select color</legend>
+
+        <div class="color-grid">
+      
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="White" required>
+            <span class="dot" style="--c:#ffffff"></span>
+            <span class="color-name">White</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Black">
+            <span class="dot" style="--c:#111111"></span>
+            <span class="color-name">Black</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Green">
+            <span class="dot" style="--c:#2ecc71"></span>
+            <span class="color-name">Green</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Dark green">
+            <span class="dot" style="--c:#1b5e20"></span>
+            <span class="color-name">Dark green</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Blue">
+            <span class="dot" style="--c:#1e5eff"></span>
+            <span class="color-name">Blue</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Light blue">
+            <span class="dot" style="--c:#7ec8ff"></span>
+            <span class="color-name">Light blue</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Pink">
+            <span class="dot" style="--c:#f7a8d6"></span>
+            <span class="color-name">Pink</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Fuchsia">
+            <span class="dot" style="--c:#ff2db2"></span>
+            <span class="color-name">Fuchsia</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Burgundy">
+            <span class="dot" style="--c:#7a1f3d"></span>
+            <span class="color-name">Burgundy</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Red">
+            <span class="dot" style="--c:#e10600"></span>
+            <span class="color-name">Red</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Brown">
+            <span class="dot" style="--c:#8b5a2b"></span>
+            <span class="color-name">Brown</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Orange">
+            <span class="dot" style="--c:#ff7a00"></span>
+            <span class="color-name">Orange</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Yellow">
+            <span class="dot" style="--c:#ffd400"></span>
+            <span class="color-name">Yellow</span>
+          </label>
+
+          <label class="color-option">
+            <input type="radio" name="bagColor" value="Grey">
+            <span class="dot" style="--c:#9e9e9e"></span>
+            <span class="color-name">Grey</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="material">Material</label>
+        <select id="material" name="material" required>
+          <option value="lycra">Lycra</option>
+          <option value="leather">Leather (+5€)</option>
+          <option value="velvet">Velvet (+5€)</option>
+        </select>
+      </div>
+
+      <fieldset class="field">
+        <legend>PAILLETTES (+5€)</legend>
+
+        <div class="inline-choices">
+          <label class="choice">
+            <input type="radio" name="sequins" value="no" checked>
+            <span>No</span>
+          </label>
+          <label class="choice">
+            <input type="radio" name="sequins" value="yes">
+            <span>Yes</span>
+          </label>
+        </div>
+
+        <div class="sequins-colors" id="sequinsColors" hidden>
+          <p class="hint">Select sequins color</p>
+
+          <div class="color-grid">
+            <label class="color-option">
+              <input type="radio" name="sequinsColor" value="Silver">
+              <span class="dot" style="--c:#c0c0c0"></span>
+              <span class="color-name">Silver</span>
+            </label>
+
+            <label class="color-option">
+              <input type="radio" name="sequinsColor" value="Gold">
+              <span class="dot" style="--c:#d4af37"></span>
+              <span class="color-name">Gold</span>
+            </label>
+
+            <label class="color-option">
+              <input type="radio" name="sequinsColor" value="Red">
+              <span class="dot" style="--c:#e10600"></span>
+              <span class="color-name">Red</span>
+            </label>
+
+            <label class="color-option">
+              <input type="radio" name="sequinsColor" value="Green">
+              <span class="dot" style="--c:#2ecc71"></span>
+              <span class="color-name">Green</span>
+            </label>
+
+            <label class="color-option">
+              <input type="radio" name="sequinsColor" value="White">
+              <span class="dot" style="--c:#ffffff"></span>
+              <span class="color-name">White</span>
+            </label>
+
+            <label class="color-option">
+              <input type="radio" name="sequinsColor" value="Fuchsia">
+              <span class="dot" style="--c:#ff2db2"></span>
+              <span class="color-name">Fuchsia</span>
+            </label>
+
+            <label class="color-option">
+              <input type="radio" name="sequinsColor" value="Blue">
+              <span class="dot" style="--c:#1e5eff"></span>
+              <span class="color-name">Blue</span>
+            </label>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          placeholder="Write your email here. You will be contacted to complete the purchase and know the waiting time."
+          required
+        >
+      </div>
+
+      <div class="total-box" aria-live="polite">
+        <span class="total-label">Provisional total</span>
+        <strong class="total-value" id="totalValue">€ 29,99</strong>
+        <p class="total-note">
+          Base price: € 29,99 (Lycra + color). Leather/Velvet +€5. Sequins +€5.
+        </p>
+      </div>
+
+      <button class="submit-button" type="submit">Send request</button>
+
+    </form>
+  </section>
+</main>
+
+<script>
+  (function () {
+    const BASE_PRICE = 29.99;
+    const EXTRA_MATERIAL = 5;
+    const EXTRA_SEQUINS = 5;
+
+    const form = document.getElementById("customizeForm");
+    const material = document.getElementById("material");
+    const totalValue = document.getElementById("totalValue");
+    const sequinsColors = document.getElementById("sequinsColors");
+
+    const money = new Intl.NumberFormat("it-IT", { style: "currency", currency: "EUR" });
+
+    function isSequinsYes() {
+      const v = form.querySelector('input[name="sequins"]:checked')?.value;
+      return v === "yes";
+    }
+
+    function materialExtra() {
+      const m = material.value;
+      return (m === "leather" || m === "velvet") ? EXTRA_MATERIAL : 0;
+    }
+
+    function sequinsExtra() {
+      return isSequinsYes() ? EXTRA_SEQUINS : 0;
+    }
+
+    function updateSequinsUI() {
+      if (isSequinsYes()) {
+        sequinsColors.hidden = false;
+      
+      } else {
+        sequinsColors.hidden = true;
+        form.querySelectorAll('input[name="sequinsColor"]').forEach(i => {
+          i.checked = false;
+          i.required = false;
+        });
+      }
+    }
+
+    function updateTotal() {
+      const total = BASE_PRICE + materialExtra() + sequinsExtra();
+      totalValue.textContent = money.format(total);
+    }
+
+    form.addEventListener("change", () => {
+      updateSequinsUI();
+      updateTotal();
+    });
+
+    updateSequinsUI();
+    updateTotal();
+  })();
+</script>
+
+ <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h4 class="footer-title">JS</h4>
+      <p class="footer-text">Clutch bags. Made in Italy.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-title">Link</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="in.stock.bags.html">Shop</a></li>
+        <li><a href="about.us.html">About us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="footer-title">Legal</h4>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="privacy.html">Cookie Policy</a></li>
+        <li><a href="#" id="open-cookie-settings">Cookie preference</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="footer-year"></span> JS. Tutti i diritti riservati.</p>
+  </div>
+</footer>
+
+<script src="javascript.js"></script>
+</body>
+</html>
