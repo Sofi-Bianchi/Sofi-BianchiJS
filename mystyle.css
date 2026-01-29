@@ -26,8 +26,7 @@ html, body { overflow-x: hidden; }
   align-items: center;
 }
 
-.nav{
-  flex: 1;                
+.nav{               
   display: flex;
   justify-content: center; 
 }
@@ -62,33 +61,6 @@ html, body { overflow-x: hidden; }
 
 .header{
   grid-template-columns: max-content 1fr max-content;
-}
-
-.header-left{
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  justify-self: start;
-}
-
-.nav{
-  justify-self: center;
-}
-
-.cta{
-  justify-self: end;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.lang-switch{
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  text-decoration: none;
-  color: #111;
-  font-weight: 600;
 }
 
 @media (max-width: 768px){
